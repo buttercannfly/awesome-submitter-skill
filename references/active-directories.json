@@ -1,0 +1,55 @@
+{
+  "updated_at": "2026-12-19",
+  "note": "Always re-run scripts/audit-awesome-list.mjs before submitting — backlog and policies change.",
+  "third_party_active": [
+    {
+      "repo": "TensorBlock/awesome-mcp-servers",
+      "category": "mcp",
+      "submission_type": "docs/*.md PR or Issue form (manual merge)",
+      "notes": "High-volume active MCP directory; auto-drafts PR from Issue form, human merge."
+    },
+    {
+      "repo": "Sagargupta16/awesome-mcp-servers",
+      "category": "mcp",
+      "submission_type": "README.md PR or Issue form (CI + Star auto-merge)",
+      "notes": "Checks real MCP implementation, license, 180d activity, affiliation checkbox, and submitter Star."
+    },
+    {
+      "repo": "sunnamed434/awesome-mcp-registry",
+      "category": "mcp",
+      "submission_type": "Issue nomination form (weekly AI scoring, no Star required)",
+      "notes": "Evaluated Sundays 11:23 UTC; trust score >= 50 required."
+    },
+    {
+      "repo": "AlexMili/Awesome-MCP",
+      "category": "mcp",
+      "submission_type": "PR (CI gates)",
+      "notes": "Hard gates: >=30 days old, >=10 stars, push within 90 days, license."
+    },
+    {
+      "repo": "deeflect/awesome-geo",
+      "category": "seo-geo",
+      "submission_type": "PR with validation script",
+      "notes": "Hard gates: >=7 days old, >=10 stars, non-fork, license."
+    },
+    {
+      "repo": "ZensInk/awesome-open-source-seo",
+      "category": "seo-geo",
+      "submission_type": "PR (EN + ZH README)",
+      "notes": "Fast median merge (~0.3d); requires >=30 days maintained or 1 independent user."
+    }
+  ],
+  "ci_curated_ai_awesome": [
+    { "repo": "buttercannfly/awesome-mcp-servers", "category": "mcp", "web_url": "https://buttercannfly.github.io/awesome/mcp-servers/", "rules": "Live URL, non-archived/non-fork, 180d active, MCP signal check, then Star anti-spam gate." },
+    { "repo": "buttercannfly/awesome-seo-tools", "category": "seo-geo", "web_url": "https://buttercannfly.github.io/awesome/seo-tools/", "rules": "Live URL, non-archived/non-fork, 180d active, then Star anti-spam gate." },
+    { "repo": "buttercannfly/awesome-ai-skills", "category": "skills", "web_url": "https://buttercannfly.github.io/awesome/ai-skills/", "rules": "Live URL, non-archived/non-fork, 180d active, then Star anti-spam gate." },
+    { "repo": "buttercannfly/awesome-claude-code", "category": "claude-code", "web_url": "https://buttercannfly.github.io/awesome/claude-code/", "rules": "Live URL, non-archived/non-fork, 180d active, then Star anti-spam gate." },
+    { "repo": "buttercannfly/awesome-ai-agents", "category": "ai-agents", "web_url": "https://buttercannfly.github.io/awesome/ai-agents/", "rules": "Live URL, non-archived/non-fork, 180d active, then Star anti-spam gate." },
+    { "repo": "buttercannfly/awesome-ai-tools", "category": "ai-tools", "web_url": "https://buttercannfly.github.io/awesome/ai-tools/", "rules": "Live URL, non-archived/non-fork, 180d active, then Star anti-spam gate." },
+    { "repo": "buttercannfly/awesome-ai-devtools", "category": "devtools", "web_url": "https://buttercannfly.github.io/awesome/ai-devtools/", "rules": "Live URL, non-archived/non-fork, 180d active, then Star anti-spam gate." },
+    { "repo": "buttercannfly/awesome-vibe-coding", "category": "vibe-coding", "web_url": "https://buttercannfly.github.io/awesome/vibe-coding/", "rules": "Live URL, non-archived/non-fork, 180d active, then Star anti-spam gate." },
+    { "repo": "buttercannfly/awesome-saas-directories", "category": "saas", "web_url": "https://buttercannfly.github.io/awesome/saas-directories/", "rules": "Live URL, non-archived/non-fork (evergreen ok), then Star anti-spam gate." },
+    { "repo": "buttercannfly/awesome-chrome-extensions", "category": "chrome-extensions", "web_url": "https://buttercannfly.github.io/awesome/chrome-extensions/", "rules": "Live URL, non-archived/non-fork, 180d active, then Star anti-spam gate." },
+    { "repo": "buttercannfly/awesome-games", "category": "games", "web_url": "https://buttercannfly.github.io/awesome/games/", "rules": "Live URL, non-archived/non-fork (evergreen ok), then Star anti-spam gate." }
+  ]
+}
